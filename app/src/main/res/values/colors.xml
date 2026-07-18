@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="maze_background">#F4E7E2</color>
+    <color name="maze_icon_background">#DECBD2</color>
+</resources>

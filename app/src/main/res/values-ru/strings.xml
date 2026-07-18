@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Лабиринт мышонка</string>
+    <string name="game_title">Лабиринт мышонка</string>
+    <string name="game_subtitle">Маленькая тропинка к уютной норке</string>
+    <string name="touch_to_begin">Коснись, чтобы начать</string>
+    <string name="tap_to_walk">Коснись свободной клетки - мышка сама найдёт дорогу</string>
+    <string name="collect_cheese">Найди три кусочка сыра и доберись до сияющей норки</string>
+    <string name="paused">Маленькая пауза в лабиринте</string>
+    <string name="touch_to_continue">Коснись, чтобы продолжить</string>
+    <string name="level_complete">Мышка нашла норку!</string>
+    <string name="journey_complete">Все сырные тропинки пройдены</string>
+    <string name="journey_complete_subtitle">Мышонок отдыхает после десяти добрых лабиринтов</string>
+    <string name="play_again">Коснись, чтобы пройти их снова</string>
+    <string name="cheese_label">Сыр</string>
+    <string name="hole_label">Норка</string>
+    <string name="level_1">Тихий уголок</string>
+    <string name="level_2">Бисквитный поворот</string>
+    <string name="level_3">Тропинка в кладовой</string>
+    <string name="level_4">Комнаты с лентами</string>
+    <string name="level_5">Уютные коробки</string>
+    <string name="level_6">Черничный поворот</string>
+    <string name="level_7">Мятный лабиринт</string>
+    <string name="level_8">Персиковый проход</string>
+    <string name="level_9">Лунный коридор</string>
+    <string name="level_10">Золотое укрытие</string>
+    <string name="accessibility_game">Лабиринт мышонка. Коснись свободной клетки, чтобы направить мышку. Собери три кусочка сыра и доберись до норки.</string>
+    <string name="accessibility_cheese_found">Сыр собран</string>
+    <string name="accessibility_level_complete">Лабиринт пройден</string>
+</resources>

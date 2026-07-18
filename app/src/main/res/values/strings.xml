@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mouse Maze</string>
+    <string name="game_title">Mouse Maze</string>
+    <string name="game_subtitle">A tiny path to a cozy mouse hole</string>
+    <string name="touch_to_begin">Touch to begin</string>
+    <string name="tap_to_walk">Tap a free tile - the mouse will find the way</string>
+    <string name="collect_cheese">Find three cheese pieces, then reach the glowing hole</string>
+    <string name="paused">A tiny maze pause</string>
+    <string name="touch_to_continue">Touch to continue</string>
+    <string name="level_complete">The mouse found the hole!</string>
+    <string name="journey_complete">Every cheese trail is complete</string>
+    <string name="journey_complete_subtitle">The little mouse is cozy after ten gentle mazes</string>
+    <string name="play_again">Touch to explore them again</string>
+    <string name="cheese_label">Cheese</string>
+    <string name="hole_label">Hole</string>
+    <string name="level_1">Gentle Nook</string>
+    <string name="level_2">Biscuit Bend</string>
+    <string name="level_3">Pantry Path</string>
+    <string name="level_4">Ribbon Rooms</string>
+    <string name="level_5">Cozy Crates</string>
+    <string name="level_6">Blueberry Turn</string>
+    <string name="level_7">Minty Maze</string>
+    <string name="level_8">Peach Passage</string>
+    <string name="level_9">Moonlit Hall</string>
+    <string name="level_10">Golden Hideaway</string>
+    <string name="accessibility_game">Mouse Maze. Tap a free tile to guide the mouse. Collect three cheese pieces, then reach the mouse hole.</string>
+    <string name="accessibility_cheese_found">Cheese collected</string>
+    <string name="accessibility_level_complete">Maze complete</string>
+</resources>
