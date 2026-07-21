@@ -33,16 +33,16 @@ measured and fitted inside the same safe margins.
 
 ## Ten mazes
 
-- **Gentle Nook** — a spacious first maze with one long central wall.
-- **Biscuit Bend** — short turns introduce route planning.
-- **Pantry Path** — narrow pantry corridors with gentle detours.
-- **Ribbon Rooms** — small connected rooms in a rose palette.
-- **Cozy Crates** — wooden crates join the soft maze walls.
-- **Blueberry Turn** — a quiet violet maze with longer corridors.
-- **Minty Maze** — compact branches in calm mint colors.
-- **Peach Passage** — warm rooms and one central crate.
-- **Moonlit Hall** — a soft evening palette and winding hallway.
-- **Golden Hideaway** — a final maze combining the learned patterns.
+- **Gentle Nook** - a spacious first maze with one long central wall.
+- **Biscuit Bend** - short turns introduce route planning.
+- **Pantry Path** - narrow pantry corridors with gentle detours.
+- **Ribbon Rooms** - small connected rooms in a rose palette.
+- **Cozy Crates** - wooden crates join the soft maze walls.
+- **Blueberry Turn** - a quiet violet maze with longer corridors.
+- **Minty Maze** - compact branches in calm mint colors.
+- **Peach Passage** - warm rooms and one central crate.
+- **Moonlit Hall** - a soft evening palette and winding hallway.
+- **Golden Hideaway** - a final maze combining the learned patterns.
 
 Every level is a real 14×8 tilemap. Automated tests flood-fill every map,
 prove that all 30 cheese pieces and all ten holes are reachable, and complete
@@ -143,7 +143,7 @@ Mouse Maze was created by **cocomelonc**. See [AUTHORS.md](AUTHORS.md),
 
 ## Русский
 
-Mouse Maze — маленькая спокойная Android-игра. Помогите мышонку пройти десять
+Mouse Maze - маленькая спокойная Android-игра. Помогите мышонку пройти десять
 лабиринтов, собрать по три кусочка сыра и добраться до уютной норки. Здесь нет
 рекламы, аналитики, сетевого доступа, покупок, таймеров и экрана проигрыша.
 Язык переключается кнопкой `EN / RU`; латиница и кириллица используют один
